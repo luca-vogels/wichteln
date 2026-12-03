@@ -14,7 +14,7 @@ const SMTP_PORT = process.env['SMTP_PORT'];
 const SMTP_SECURE = process.env['SMTP_SECURE'] === 'true';
 const SMTP_USER = process.env['SMTP_USER'];
 const SMTP_PASSWORD = process.env['SMTP_PASSWORD'];
-
+const SMTP_FROM = process.env['SMTP_FROM'] || SMTP_USER;
 
 type GroupEntry = {
     name: string;
@@ -253,6 +253,7 @@ for(let i=0; i < shuffledGroup.length; i++){
 
     sendingPromises.push(
         transport.sendMail({
+            from: SMTP_FROM,
             html: bodyHtml,
             subject: subject,
             text: bodyText,

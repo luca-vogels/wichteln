@@ -1,0 +1,21 @@
+🎄 ✨ WEIHNACHTSWICHTELN {{YEAR}} ✨ 🎄
+
+Dein Wichtel-Los ist gezogen!
+
+Hallo {{GIVER}},
+
+die Weihnachtszeit rückt näher und es wird Zeit für eine kleine Überraschung!
+
+Dieses Jahr darfst du folgende Person beschenken:
+
+🎁 DU BESCHENKST 🎁
+
+{{RECIPIENT}}
+
+🤫 Pssst ... streng geheim!
+
+Verrate niemandem, wen du gezogen hast. Schließlich soll die Überraschung bis zur Bescherung bestehen bleiben!
+
+Frohes Wichteln und eine wundervolle Weihnachtszeit! 🎅
+
+Dein Weihnachtswichtel

@@ -1,0 +1,21 @@
+{
+  "name": "wichteln",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./bin/main.js",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "npx tsc",
+    "start": "node ./bin/main.js --production"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "tsx": "4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "inquirer": "^14.3.1",
+    "nodemailer": "^10.6.3"
+  }
+}
